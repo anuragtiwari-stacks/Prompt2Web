@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt2Web — AI Website Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">P</span><span>Prompt2Web</span></div>
+      <div class="side-label">WORKSPACE</div>
+      <div class="workspace-pill">✦ &nbsp; New website project</div>
+      <div class="side-note">
+        <strong>Your AI developer</strong>
+        <p>Describe an idea. Build a real website. Refine it through conversation.</p>
+      </div>
+      <div class="sidebar-bottom">Powered by Gemini · Local workspace</div>
+    </aside>
+
+    <section class="main-panel">
+      <header class="topbar">
+        <div><span class="status-dot"></span> Agent ready</div>
+        <a href="/preview/" target="_blank" rel="noreferrer" class="preview-link">Open preview ↗</a>
+      </header>
+
+      <div class="content">
+        <section class="intro" id="intro">
+          <div class="eyebrow">YOUR AI WEBSITE DEVELOPER</div>
+          <h1>What do you want<br>to <span>build today?</span></h1>
+          <p>Describe your website in plain language. Prompt2Web will plan it, write the files and prepare a live preview.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Create a premium portfolio website for a Java full-stack developer with projects, skills, experience and contact sections. Use a dark modern design.">◈ Developer portfolio</button>
+            <button class="suggestion" data-prompt="Create a responsive landing page for a SaaS productivity product with pricing, features, testimonials and a call to action.">✧ SaaS landing page</button>
+            <button class="suggestion" data-prompt="Create a modern online coding course website with course cards, search, category filters and a responsive navigation bar.">▦ Course website</button>
+          </div>
+        </section>
+
+        <section class="activity hidden" id="activity">
+          <div class="activity-heading"><span class="pulse"></span><strong>Building your website</strong><span id="step-count"></span></div>
+          <div id="log" class="log"></div>
+        </section>
+
+        <form id="prompt-form" class="composer">
+          <textarea id="prompt" rows="3" placeholder="Describe the website you want to create or the changes you need..." required></textarea>
+          <div class="composer-footer">
+            <span>Enter to send · Shift + Enter for a new line</span>
+            <button id="build-button" type="submit"><span>Build website</span> <b>↑</b></button>
+          </div>
+        </form>
+        <div id="result" class="result hidden"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
